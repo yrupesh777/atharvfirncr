@@ -1,0 +1,48 @@
+body {
+    font-family: "Bodoni BK BT", serif;
+    margin: 20px;
+
+    /* 🔥 Indian Law Dark Background */
+    background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+    url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f");
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #ffffff; /* full white text */
+}
+
+/* Glow effect for all text */
+h1, h2, h3, h4, h5, h6, p {
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.9);
+}
+
+h1 {
+    text-align: center;
+    font-size: 42px;
+}
+
+h2 {
+    font-size: 34px;
+    color: #ffd700; /* gold highlight */
+}
+
+h3, h4, h5, h6 {
+    font-size: 26px;
+    display: inline;
+    color: #00e6e6; /* light cyan */
+}
+
+p {
+    font-size: 22px;
+    margin-left: 20px;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+hr {
+    border: 1px solid rgba(255,255,255,0.5);
+}
